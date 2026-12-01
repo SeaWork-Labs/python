@@ -1,0 +1,23 @@
+fastapi
+uvicorn
+requests
+trafilatura
+readability-lxml
+jieba
+matplotlib
+python-docx
+openpyxl
+python-pptx
+reportlab
+Pillow
+numpy
+# 可选：繁简转换（to_simplified / to_traditional）
+opencc-python-reimplemented
+# 可选：black（代码格式化 format_python）
+black
+# 可选：PDF 处理（pdf_extract_text / pdf_merge / pdf_split）
+pypdf
+# 可选：PDF 转图片 / OCR（pdf_to_images / ocr_pdf），需系统安装 tesseract
+pymupdf
+
+
